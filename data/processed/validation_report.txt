@@ -1,0 +1,35 @@
+Dataset: /home/z/my-project/twitter-engagement-analytics-dashboard/data/raw/twitter_engagement_data.csv
+Rows: 5,000  |  Columns: 24
+
+  [PASS] Null values  --  Total nulls: 0  |  None
+
+  [PASS] Duplicate Tweet_IDs  --  Total: 5000  |  Unique: 5000  |  Duplicates: 0
+
+  [PASS] Engagement sum  --  Failing rows: 0  (tolerance ±0.5)
+
+  [PASS] Engagement rate formula  --  Failing rows: 0  (tolerance ±0.5 pp)
+
+  [PASS] Media columns zero check  --  Rows without media: 2142  |  Non-zero Media_Views: 0  |  Non-zero Media_Engagements: 0
+
+  [PASS] URL_Clicks zero check  --  Rows without link: 3007  |  Non-zero URL_Clicks: 0
+
+  [PASS] Hashtag_Clicks zero check  --  Rows without hashtag: 1798  |  Non-zero Hashtag_Clicks: 0
+
+  [PASS] No negative values  --  Total negative values: 0
+
+  [PASS] Dates in 2020  --  Out-of-range or invalid dates: 0
+
+======================================================================
+VALIDATION SUMMARY
+======================================================================
+  [PASS] Check 1: Null values
+  [PASS] Check 2: Duplicate Tweet_IDs
+  [PASS] Check 3: Engagement arithmetic
+  [PASS] Check 4: Engagement_Rate formula
+  [PASS] Check 5: Media columns consistency
+  [PASS] Check 6: URL_Clicks consistency
+  [PASS] Check 7: Hashtag_Clicks consistency
+  [PASS] Check 8: No negative values
+  [PASS] Check 9: Dates within 2020
+
+  Total: 9 PASSED, 0 FAILED out of 9 checks
